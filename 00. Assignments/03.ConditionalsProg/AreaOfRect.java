@@ -11,6 +11,6 @@ public class AreaOfRect {
         double width = sc.nextDouble();
         double area = length * width;
         System.out.println("The area of rectangle is : "+ area);
-    }
+    } 
     
 }

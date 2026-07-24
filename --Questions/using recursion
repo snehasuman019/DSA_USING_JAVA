@@ -1,0 +1,29 @@
+1. Factorial
+2. set of n numbers
+3. Fabonacci 
+4. power of number
+5. sum of digit
+6. GCD / LCM
+7. print numbers from 1 to n
+8. print numbers from n to 1
+9. palindrome number
+10. Count of digit
+11. Reverse String
+12. Reverse number
+13. Product of digit
+14. palindrome String
+15. count vowels / consonents
+
+
+
+
+array insertion program 
+arr[5] = {10,20,30,40,50}
+index = 3
+element = 35
+
+write a program for linear search 
+write the program for binary search 
+write a program of bubble sort using recursion
+write a program of selection sort using recursion
+leaders of array 

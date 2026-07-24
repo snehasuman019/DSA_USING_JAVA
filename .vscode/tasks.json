@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Java 8",
+      "type": "shell",
+      "command": "javac --release 8 ${file} && java ${fileBasenameNoExtension}",
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

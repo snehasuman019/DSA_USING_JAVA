@@ -21,4 +21,16 @@ public class SearchIn2DArray {
         }
         return new int[]{-1, -1};
     }
+    static int[] max(int[][] arr, int target){
+        int max = Integer.MIN_VALUE;
+        for(int row = 0; row < arr.length; row++){
+           for(int[] ints:arr){
+            for(int anInt : ints){
+                if(anInt > max){
+                    max = anInt;
+                }
+            }
+        }
+        return max;
 }
+    }
